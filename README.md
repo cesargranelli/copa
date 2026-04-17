@@ -1,42 +1,19 @@
-# DOCUMENTATION
-
-## Overview
-Copa is a project designed to provide users with a seamless experience in managing their tasks.
-
-## Features
-- User Authentication
-- Task Management
-- Notifications
-- Reporting
+# README
 
 ## Technical Stack
-- Frontend: React
-- Backend: Node.js, Express
-- Database: MongoDB
-- Deployment: Heroku
+
+- Node.js 12.20.1
+- npm 6.x+
+- Ionic 3.9.2
+- TypeScript 2.6.2
+
+## Requirements
+
+- Node.js 12.20.1
+- npm 6.x+
+- Ionic 3.9.2
+- TypeScript 2.6.2
 
 ## Installation
-1. Clone the repository: `git clone https://github.com/cesargranelli/copa.git`
-2. Navigate to the project directory: `cd copa`
-3. Install dependencies: `npm install`
-4. Start the application: `npm start`
 
-## Usage
-Ensure you have Node.js and MongoDB installed. Access the application via `http://localhost:3000` after starting.
-
-## Architecture
-The project follows a modular architecture, separating concerns between the frontend and backend, facilitating scalability and maintenance.
-
-## API Reference
-### Authentication
-- POST /api/auth/login
-- POST /api/auth/register
-
-### Tasks
-- GET /api/tasks
-- POST /api/tasks
-- PUT /api/tasks/:id
-- DELETE /api/tasks/:id
-
-## License
-This project is licensed under the MIT License.
+Install dependencies with npm or yarn.
