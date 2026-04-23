@@ -1,0 +1,1 @@
+ C:\\Projetos\\Copa\\copa\\.dart_tool\\flutter_build\\9af32b14d0ab94501ab175e063bff3f7\\dart_build_result.json: 
