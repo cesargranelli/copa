@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+
+import '../../../../data/repositories/auth_repository.dart';
 import '../../../routing/app_router.dart';
-import '../../authentication/data/auth_repository.dart';
 import '../../authentication/data/user_repository.dart';
 
 class DashboardPage extends ConsumerWidget {

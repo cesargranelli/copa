@@ -1,6 +1,8 @@
 import 'dart:async';
+
 import 'package:riverpod_annotation/riverpod_annotation.dart';
-import '../data/auth_repository.dart';
+
+import '../../../../data/repositories/auth_repository.dart';
 
 part 'signin_controller.g.dart';
 

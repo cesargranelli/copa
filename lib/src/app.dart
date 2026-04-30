@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import 'routing/app_router.dart';
 
 class MyApp extends ConsumerWidget {
@@ -13,7 +14,7 @@ class MyApp extends ConsumerWidget {
       title: 'Copa',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF0D47A1), // Blue
+          seedColor: const Color(0xFF0D47A1),
           brightness: Brightness.light,
         ),
         useMaterial3: true,

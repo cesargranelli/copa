@@ -37,6 +37,7 @@ String _$signinControllerHash() => r'534d7e90b35fa91806f45950d49c708c566c4988';
 
 abstract class _$SigninController extends $AsyncNotifier<void> {
   FutureOr<void> build();
+
   @$mustCallSuper
   @override
   void runBuild() {

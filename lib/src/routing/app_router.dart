@@ -1,15 +1,16 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../features/authentication/data/auth_repository.dart';
+import '../../data/repositories/auth_repository.dart';
+import '../../ui/features/signup/view_models/signup_viewmodel.dart';
+import '../../ui/features/signup/widgets/signup_screen.dart';
 import '../features/authentication/presentation/signin_page.dart';
-import '../features/authentication/presentation/signup_page.dart';
-import '../features/dashboard/presentation/dashboard_page.dart';
-import '../features/profile/presentation/profile_page.dart';
 import '../features/campeonato/presentation/campeonato_page.dart';
+import '../features/dashboard/presentation/dashboard_page.dart';
 import '../features/palpite/presentation/palpite_page.dart';
-import '../features/resultado/presentation/resultado_page.dart';
+import '../features/profile/presentation/profile_page.dart';
 import '../features/resultado/presentation/aposta_page.dart';
+import '../features/resultado/presentation/resultado_page.dart';
 
 enum AppRoute {
   signin,
@@ -47,7 +48,7 @@ final goRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/signup',
         name: AppRoute.signup.name,
-        builder: (context, state) => const SignupPage(),
+        builder: (context, state) => SignupScreen(viewModel: SignupViewModel()),
       ),
       GoRoute(
         path: '/dashboard',

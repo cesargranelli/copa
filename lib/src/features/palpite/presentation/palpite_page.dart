@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
-import '../../authentication/data/auth_repository.dart';
+
+import '../../../../data/repositories/auth_repository.dart';
 import '../../authentication/data/user_repository.dart';
 import '../data/palpite_repository.dart';
 import '../data/rodada_repository.dart';

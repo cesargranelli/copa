@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../authentication/data/auth_repository.dart';
+
+import '../../../../data/repositories/auth_repository.dart';
 import '../../authentication/data/user_repository.dart';
 
 class ProfilePage extends ConsumerWidget {
@@ -9,7 +10,7 @@ class ProfilePage extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final user = ref.watch(authStateChangesProvider).value;
-    
+
     if (user == null) {
       return const Scaffold(body: Center(child: Text('Not logged in')));
     }
@@ -20,7 +21,8 @@ class ProfilePage extends ConsumerWidget {
       appBar: AppBar(title: const Text('Perfil')),
       body: userDataAsync.when(
         data: (appUser) {
-          if (appUser == null) return const Center(child: Text('Usuário não encontrado'));
+          if (appUser == null)
+            return const Center(child: Text('Usuário não encontrado'));
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [
@@ -31,7 +33,11 @@ class ProfilePage extends ConsumerWidget {
                       radius: 50,
                       backgroundColor: Colors.blue.shade100,
                       child: appUser.foto.isEmpty || appUser.foto == 'false'
-                          ? const Icon(Icons.person, size: 60, color: Colors.blue)
+                          ? const Icon(
+                              Icons.person,
+                              size: 60,
+                              color: Colors.blue,
+                            )
                           : Image.network(appUser.foto),
                     ),
                     Positioned(
@@ -41,7 +47,11 @@ class ProfilePage extends ConsumerWidget {
                         radius: 18,
                         backgroundColor: Colors.blue,
                         child: IconButton(
-                          icon: const Icon(Icons.camera_alt, size: 18, color: Colors.white),
+                          icon: const Icon(
+                            Icons.camera_alt,
+                            size: 18,
+                            color: Colors.white,
+                          ),
                           onPressed: () {
                             // Camera integration not implemented in this mock
                           },
@@ -61,7 +71,10 @@ class ProfilePage extends ConsumerWidget {
                     ),
                     const Divider(height: 1),
                     ListTile(
-                      leading: const Icon(Icons.alternate_email, color: Colors.blue),
+                      leading: const Icon(
+                        Icons.alternate_email,
+                        color: Colors.blue,
+                      ),
                       title: Text(appUser.email),
                     ),
                     const Divider(height: 1),

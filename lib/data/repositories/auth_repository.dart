@@ -3,21 +3,29 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class AuthRepository {
   AuthRepository(this._auth);
+
   final FirebaseAuth _auth;
 
   Stream<User?> authStateChanges() => _auth.authStateChanges();
+
   User? get currentUser => _auth.currentUser;
 
-  Future<void> signInWithEmailAndPassword(String email, String password) {
-    return _auth.signInWithEmailAndPassword(email: email, password: password);
+  Future<void> createUserWithEmailAndPassword(String email, String password) {
+    return FirebaseAuth.instance.createUserWithEmailAndPassword(
+      email: email,
+      password: password,
+    );
   }
 
-  Future<void> createUserWithEmailAndPassword(String email, String password) {
-    return _auth.createUserWithEmailAndPassword(email: email, password: password);
+  Future<void> signInWithEmailAndPassword(String email, String password) {
+    return FirebaseAuth.instance.signInWithEmailAndPassword(
+      email: email,
+      password: password,
+    );
   }
 
   Future<void> signOut() {
-    return _auth.signOut();
+    return FirebaseAuth.instance.signOut();
   }
 }
 
